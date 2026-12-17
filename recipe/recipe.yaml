@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.5.20261204"
+  version: "3.1.5.20261216"
 
 package:
   name: types-openpyxl
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-openpyxl/types_openpyxl-${{ version }}.tar.gz
-  sha256: bbfeee95a1bf41b3a6264f6a3ad8a1746f5094452e9cf0be7edb120a902d104d
+  sha256: b5d5e71e2d3ce99ed11067adb7d85076e812f2b4783ced8bb1ec2aeddb515330
 
 build:
   number: 0
